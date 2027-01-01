@@ -26,8 +26,8 @@ export const Navbar = () => {
     return (
         <header className={`fixed top-0 left-0 right-0 transition-all duration-500 ${isScrolled ? "glass-strong py-2" : "bg-transparent py-5"}  z-50`}>
             <nav className="container mx-auto px-6 flex items-center justify-between">
-                <a className="text-xl font-bold hover:text-primary tracking-tight" href="#">
-                    RB<span className="text-primary">.</span>
+                <a className="text-xl font-bold hover:text-primary tracking-tight" href="#"><img src="/favicon.png" alt="Logo" className="w-9 h-9 inline-block mr-2" />
+                    {/* RB<span className="text-primary">.</span> */}
                 </a>
 
                 {/* Desktop Navigation */}
