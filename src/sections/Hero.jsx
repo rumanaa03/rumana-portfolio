@@ -62,12 +62,12 @@ export const Hero = () => {
             </div>
 
             {/* Content */}
-            <div className="container mx-auto px-6 pt-32 pb-20 relative z-10">
+            <div className="container mx-auto px-6 pt-30 pb-20 relative z-10">
                 <div className="grid lg:grid-cols-2 gap-12 items-center">
                     {/* Left Column - Text Content */}
                     <div className="space-y-8">
                         <div className="animate-fade-in">
-                            <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full glass text-sm text-primary">
+                            <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full glass text-xs text-primary">
                                 <span className="w-2 h-2 bg-primary rounded-full animate-pulse" />
                                 Software Developer • AI/ML Enthusiast • Technology Innovator
                             </span>
@@ -75,27 +75,25 @@ export const Hero = () => {
 
                         {/* Headline */}
                         <div className="space-y-4">
-                            <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold leading-tight animate-fade-in animation-delay-100">
+                            <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold leading-tight animate-fade-in animation-delay-100">
                                 Crafting <span className="text-primary glow-text">intelligent</span>
-                                <br />
-                                digital
-                                <br />
+                                {' '} digital {' '}
                                 <span className="font-serif italic font-normal text-white">
                                     experiences.
                                 </span>
                             </h1>
-                            <p className="text-lg text-muted-foreground max-w-lg animate-fade-in animation-delay-200">
+                            <p className="text-md text-muted-foreground animate-fade-in animation-delay-200">
                                 I'm a Software Developer at IBM, working on enterprise applications and AI-powered solutions. With a background in Artificial Intelligence and Machine Learning, I enjoy building software, developing intelligent systems, and solving real-world problems through technology.
                             </p>
                         </div>
 
                         {/* CTAs */}
                         <div className="flex flex-wrap gap-4 animate-fade-in animation-delay-300">
-                            <Button size="lg">
-                                Contact Me <ArrowRight className="w-5 h-5" />
+                            <Button className="w-37 h-10 text-sm flex items-center">
+                                Contact Me <ArrowRight className="w-4 h-4" />
                             </Button>
                             <AnimatedBorderButton>
-                                <Download className="w-5 h-5" />
+                                <Download className="w-4 h-4" />
                                 Download CV
                             </AnimatedBorderButton>
                         </div>
@@ -121,7 +119,7 @@ export const Hero = () => {
                     {/* Right Column - Profile Image */}
                     <div className="relative animate-fade-in animation-delay-300">
                         {/* Profile Image */}
-                        <div className="relative max-w-md mx-auto">
+                        <div className="relative max-w-xs mx-auto">
                             <div
                                 className="absolute inset-0 rounded-3xl bg-gradient-to-br from-primary/30 via-transparent to-primary/10 blur-2xl animate-pulse"
                             />
@@ -147,8 +145,8 @@ export const Hero = () => {
                 </div>
 
                 {/* Skills Section */}
-                <div className="mt-20 animate-fade-in animation-delay-600">
-                    <p className="text-sm text-muted-foreground mb-6 text-center">
+                <div className="mt-20 lg:mt-6 animate-fade-in animation-delay-600">
+                    <p className="text-sm text-muted-foreground mb-3 text-center">
                         Technologies I work with
                     </p>
                     <div className="relative overflow-hidden">
