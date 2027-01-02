@@ -93,7 +93,7 @@ export const Hero = () => {
                                 Contact Me <ArrowRight className="w-4 h-4" />
                             </Button>
                             <AnimatedBorderButton>
-                                <Download className="w-4 h-4" />
+                                <Download className="w-6 h-4" />
                                 Download CV
                             </AnimatedBorderButton>
                         </div>

@@ -7,7 +7,7 @@ export const AnimatedBorderButton = ({ children }) => {
         focus-visible:ring-primary focus-visible:ring-offset-2 
         disabled:opacity-50 disabled:cursor-not-allowed group 
         px-8 py-4 font-medium rounded-full overflow-visible 
-        animated-border w-44 h-10 text-sm flex items-center"
+        animated-border w-50 h-10 text-sm flex items-center"
     >
       {/* Animated SVG Border */}
       <svg
